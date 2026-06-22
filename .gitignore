@@ -1,0 +1,19 @@
+# Angular
+node_modules/
+.angular/
+dist/
+.vscode/
+.env
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
